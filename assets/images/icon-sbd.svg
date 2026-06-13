@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="12" fill="#181818"/>
+  <path d="M14 42H18V22H14V42Z" fill="#FFDB6E"/>
+  <path d="M22 42H26V32H22V42Z" fill="#FFDB6E"/>
+  <path d="M30 42H34V22H30V42Z" fill="#FFDB6E"/>
+  <path d="M38 42H42V32H38V42Z" fill="#FFDB6E"/>
+  <path d="M46 42H50V22H46V42Z" fill="#FFDB6E"/>
+  <path d="M12 18H52V22H12V18Z" fill="#FFBC5E"/>
+  <path d="M20 46H44V50H20V46Z" fill="#FFBC5E"/>
+  <text x="32" y="36" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff">SBD</text>
+</svg>
